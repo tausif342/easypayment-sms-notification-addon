@@ -1,0 +1,45 @@
+{
+  "name": "@easypayment/sms-notification",
+  "version": "1.0.0",
+  "description": "SMS notification package for Easy Payment Gateway - send payment SMS via Twilio, MSG91, and BulkSMSBD gateways with OTP support",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "easypayment",
+    "payment-gateway",
+    "sms",
+    "notification",
+    "twilio",
+    "msg91",
+    "bulksmsbd",
+    "otp",
+    "bangladesh"
+  ],
+  "author": "Easy Payment",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/easypayment/sms-notification"
+  },
+  "dependencies": {
+    "twilio": "^5.0.3"
+  },
+  "devDependencies": {
+    "@types/twilio": "^3.19.3",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
